@@ -26,6 +26,8 @@ grep -n 'herdr-resume.pl' ~/.claude/settings.json
 
 If it matches, the hook was installed by hand and would run twice. Show the user the `SessionStart` entry and ask before removing it. Remove only that entry and keep every other setting. Do not delete `~/.claude/hooks/herdr-resume.pl` without asking.
 
+Also run `claude plugin list`. If it shows `comeback`, that plugin does the same job. Ask the user which one to keep, and do not install both.
+
 ### 3. Run the test and install
 
 From the repository root:
@@ -64,6 +66,10 @@ A protected tab shows `claude --resume <session-id>`. An empty second column mea
 This file also holds private terminal tokens. Never print it whole, copy it or edit it.
 
 Only a real restart proves the whole flow. Tell the user this check does not replace one, and never restart the computer yourself.
+
+## When to remove it
+
+This plugin is a workaround until Claude Code reports OSC 7577 itself. Check [anthropics/claude-code#112408](https://github.com/anthropics/claude-code/issues/112408) and the Claude Code changelog. Once the user's version supports it, suggest uninstalling with the commands in `README.md`. Ask before you uninstall.
 
 ## Safety
 

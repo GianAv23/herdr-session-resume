@@ -10,7 +10,19 @@ Without it, Herdr restores each tab as a blank shell and you must run `claude --
 - The Herdr desktop app with Herdr Core 0.1.23 or later (`hc --version`)
 - Claude Code (tested with 2.1.358)
 
-The Herdr terminal UI from `herdr.dev/tui` is a different product. It has its own integration: `herdr integration install claude`.
+## Do you need this?
+
+| You use | What to do |
+|---|---|
+| Herdr desktop app on macOS | Install this plugin. |
+| Herdr terminal UI (TUI, the `herdr` command) | Do not install it. Run `herdr integration install claude` instead. |
+| Herdr desktop app on Linux | This plugin does not support Linux. See [Comeback](https://github.com/subils/Comeback). |
+
+The desktop app can already reopen a program after a restart, but only if the program reports its resume command (OSC 7577). Claude Code does not report it yet, so this plugin does.
+
+[Comeback](https://github.com/subils/Comeback) is another community plugin with the same purpose. We have not tested it. Do not run both.
+
+This is an unofficial workaround, not made by Herdr or Anthropic. Uninstall it once Claude Code reports OSC 7577 itself. Track that in [anthropics/claude-code#112408](https://github.com/anthropics/claude-code/issues/112408). Background: [herdrdev/herdr-app#974](https://github.com/herdrdev/herdr-app/issues/974).
 
 ## Install
 
