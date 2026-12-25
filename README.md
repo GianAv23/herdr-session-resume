@@ -79,3 +79,7 @@ claude plugin marketplace remove herdr-session-resume
 ```
 
 Open tabs stay protected until you exit Claude in them.
+
+## License
+
+[MIT](LICENSE)
