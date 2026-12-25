@@ -1,0 +1,8 @@
+{
+  "name": "herdr-session-resume",
+  "version": "1.0.0",
+  "description": "Reopens Claude Code conversations in their Herdr tabs after a reboot or crash (macOS).",
+  "author": {
+    "name": "herdr-session-resume contributors"
+  }
+}

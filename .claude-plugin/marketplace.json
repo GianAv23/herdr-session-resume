@@ -1,0 +1,14 @@
+{
+  "name": "herdr-session-resume",
+  "owner": {
+    "name": "herdr-session-resume contributors"
+  },
+  "plugins": [
+    {
+      "name": "herdr-session-resume",
+      "source": "./",
+      "description": "Reopens Claude Code conversations in their Herdr tabs after a reboot or crash (macOS)."
+    }
+  ],
+  "description": "Installs the herdr-session-resume hook for Claude Code."
+}
